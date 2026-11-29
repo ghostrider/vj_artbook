@@ -8,6 +8,8 @@ first; maintained by the book-editor agent.
 
 | Idea | Tags | Added |
 |------|------|-------|
+| [Ferrofluid Spike Fields](ferrofluid-spike-fields.md) | physics, fluids, magnetism, shader, 3d | 2026-11-29 |
+| [Manfred Mohr Hypercube Projections](manfred-mohr-hypercube-projections.md) | art-history, geometry, hypercube, wireframe, computer-art | 2026-11-29 |
 | [Vera Molnar Algorithmic Interruptions](vera-molnar-algorithmic-interruptions.md) | art-history, generative, grid, geometry, computer-art | 2026-11-22 |
 | [Lenia Continuous Artificial Life](lenia-continuous-artificial-life.md) | simulation, artificial-life, cellular-automata, shader, organic | 2026-11-22 |
 | [Borromean Rings](borromean-rings.md) | topology, sculpture, geometry, 3d | 2026-11-20 |

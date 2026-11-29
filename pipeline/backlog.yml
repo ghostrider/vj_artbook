@@ -390,3 +390,52 @@ ideas:
     tags: [art-history, generative, grid, geometry, computer-art]
     found: 2026-11-22
     published: 2026-11-22
+  - slug: ascii-character-rendering
+    title: ASCII Character Rendering
+    status: published
+    part: looks
+    pitch: Rebuild any live image from a grid of text characters chosen by brightness, as in ASCII art and ASCII animation. A pixel-shader version keeps it real-time; cell size, character ramp, colour mode and font go on knobs, and the grid can jump or scramble on the beat for a terminal-hacker club look.
+    sources:
+      - https://ianparberry.com/art/ascii/shader/
+      - https://roysac.com/asciimation.html
+      - https://discourse.processing.org/t/ascii-art-glsl-shaders/44122
+    tags: [look, ascii, text, pixel, retro]
+    found: 2026-11-29
+    published: 2026-11-29
+  - slug: thermal-false-colour-palettes
+    title: Thermal False-Colour Palettes
+    status: published
+    part: looks
+    pitch: Map the brightness of any footage onto a thermal-camera palette (iron, rainbow, white-hot, arctic) so bodies and light read as heat. A colour-reduction look with art roots in thermal-imaging photography and heat painting; palette choice, contrast window and temperature offset on faders let the image flare from cold blue to white-hot on the drop.
+    sources:
+      - https://en.wikipedia.org/wiki/False_color
+      - https://www.flir.com/discover/industrial/picking-a-thermal-color-palette/
+      - https://www.flir.com/discover/professional-tools/painting-with-heat-artist-uses-flir-cameras-to-make-and-display-his-heated-thermal-canvas/
+      - https://www.digitec.ch/en/page/i-have-made-useless-thermal-images-and-call-it-art-16853
+    tags: [look, false-colour, color-grading, gradient-map, thermal]
+    found: 2026-11-29
+    published: 2026-11-29
+  - slug: manfred-mohr-hypercube-projections
+    title: Manfred Mohr Hypercube Projections
+    status: published
+    part: visuals
+    pitch: Manfred Mohr, a pioneer of algorithmic art, spent decades rendering the rotating 4D to 12D hypercube as sparse white line structures, and later cut them into edge subsets. Rebuild it as a live wireframe generator where rotation planes, edge selection and dimension go on MIDI, so the cube unfolds and breaks apart on the beat.
+    sources:
+      - https://www.vice.com/en/article/manfred-mohr-these-digital-artworks-depict-the-impossible-to-visualize-hypercube
+      - https://en.wikipedia.org/wiki/Manfred_Mohr
+      - https://emohr.com/tx101.html
+    tags: [art-history, geometry, hypercube, wireframe, computer-art]
+    found: 2026-11-29
+    published: 2026-11-29
+  - slug: ferrofluid-spike-fields
+    title: Ferrofluid Spike Fields
+    status: published
+    part: visuals
+    pitch: A magnetic fluid rises into regular spikes and labyrinth ridges under a magnetic field, glossy black and sculptural. Fake it as a height-field or raymarched surface with spike density, field strength and magnet positions on knobs, and audio bass makes the spikes surge and collapse.
+    sources:
+      - https://www.shadcn.io/shaders/ferrofluid-shader
+      - https://80.lv/articles/accurate-large-scale-simulation-of-ferrofluids-002sgr/
+      - https://discovery.kaust.edu.sa/en/article/1059/ferrofluid-surface-simulations-go-more-than-skin-deep
+    tags: [physics, fluids, magnetism, shader, 3d]
+    found: 2026-11-29
+    published: 2026-11-29

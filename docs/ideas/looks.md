@@ -8,6 +8,8 @@ effects chain of the book. Newest first; maintained by the book-editor agent.
 
 | Idea | Tags | Added |
 |------|------|-------|
+| [Thermal False-Colour Palettes](thermal-false-colour-palettes.md) | look, false-colour, color-grading, gradient-map, thermal | 2026-11-29 |
+| [ASCII Character Rendering](ascii-character-rendering.md) | look, ascii, text, pixel, retro | 2026-11-29 |
 | [Risograph Overprint and Misregistration](risograph-overprint-misregistration.md) | look, print, risograph, halftone, color | 2026-11-22 |
 | [VHS Tape Degradation](vhs-tape-degradation.md) | look, vhs, analog-video, retro, glitch | 2026-11-22 |
 | [Tritone Red, White and Black](tritone-red-white-black.md) | look, color-grading, graphic, video | 2026-11-22 |
