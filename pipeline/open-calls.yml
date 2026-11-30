@@ -201,3 +201,36 @@ calls:
     found: 2026-11-23
     status: ignored
     notes: "Listing says artists and creatives across Asia only; not eligible. Official page not fetched."
+  - id: ssa-mapping-festival-2026
+    title: "SSA Mapping Festival 2026 international open call"
+    organizer: "SSA Mapping Festival"
+    location: "Brazil (worldwide call)"
+    kind: [projection-mapping]
+    deadline: 2026-11-02
+    fee_or_budget: "Screening fee R$500 per work; awards R$2,500-3,500"
+    url: https://www.artrabbit.com/artist-opportunities/2026/november/ssa-mapping-festival-2026-international-open-call
+    found: 2026-11-30
+    status: expired
+    notes: "Worldwide projection-mapping call, expired 2026-11-02. Listing via ArtRabbit; official site not located. Watch for next edition."
+  - id: goetz-medienkunstpreis-2027
+    title: "Sammlung Goetz Medienkunstpreis 2027"
+    organizer: "Sammlung Goetz / Akademie der Bildenden Kuenste Muenchen"
+    location: "Munich, Germany"
+    kind: [video-art]
+    deadline: 2026-11-20
+    fee_or_budget: "EUR 5,000 incl. production"
+    url: https://www.sammlung-goetz.de/assets/sammlung-goetz/Bilder_und_Dokumente/News/2026/Ausschreibung_Medienkunstpreis_2027_EN.pdf
+    found: 2026-11-30
+    status: ignored
+    notes: "Only for Munich Academy students and recent graduates; expired 2026-11-20."
+  - id: bristol-light-festival-2027
+    title: "Bristol Light Festival 2027 call for artists"
+    organizer: "Bristol Light Festival"
+    location: "Bristol, UK"
+    kind: [light-art]
+    deadline: 2026-06-08
+    fee_or_budget: null
+    url: https://www.bristollightfestival.org/call-for-artists
+    found: 2026-11-30
+    status: expired
+    notes: "Deadline per Bristol24/7 article; expired. Watch for the 2028 call."

@@ -4,7 +4,7 @@ Current open calls for VJs, video art, projection mapping, light art and audiovi
 performance. Maintained by the open-call-scout agent. Always check the official
 page before applying.
 
-Last updated: 2026-11-23
+Last updated: 2026-11-30
 
 ## Closing soon
 
@@ -25,4 +25,4 @@ Last updated: 2026-11-23
 
 ## Rolling / no deadline
 
-None verified in this run.
+None verified in this run. (Candidates seen but not recorded because the official page could not be verified: the ARCHAIVE residency, deadline 2026-12-07 per an aggregator listing, eligibility for Swiss residents unconfirmed.)
