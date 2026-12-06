@@ -8,6 +8,8 @@ first; maintained by the book-editor agent.
 
 | Idea | Tags | Added |
 |------|------|-------|
+| [Bridget Riley Wave Stripes](bridget-riley-wave-stripes.md) | op-art, art-history, stripes, geometry, wave | 2026-12-06 |
+| [Differential Growth Curves](differential-growth-curves.md) | biology, growth, generative, simulation, lines | 2026-12-06 |
 | [Ferrofluid Spike Fields](ferrofluid-spike-fields.md) | physics, fluids, magnetism, shader, 3d | 2026-11-29 |
 | [Manfred Mohr Hypercube Projections](manfred-mohr-hypercube-projections.md) | art-history, geometry, hypercube, wireframe, computer-art | 2026-11-29 |
 | [Vera Molnar Algorithmic Interruptions](vera-molnar-algorithmic-interruptions.md) | art-history, generative, grid, geometry, computer-art | 2026-11-22 |

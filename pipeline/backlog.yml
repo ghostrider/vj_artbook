@@ -439,3 +439,51 @@ ideas:
     tags: [physics, fluids, magnetism, shader, 3d]
     found: 2026-11-29
     published: 2026-11-29
+  - slug: pixel-sorting-streaks
+    title: Pixel Sorting Streaks
+    status: published
+    part: looks
+    pitch: Sort runs of pixels by brightness or hue along rows, columns or angles, so an image melts into combed, dripping streaks, the signature glitch of Kim Asendorf. Live, a threshold mask decides which pixels get sorted; threshold, sort direction and sort key go on knobs, and a beat can sweep the sorted area across the frame.
+    sources:
+      - https://log.fakewhale.xyz/kim-asendorf-from-pixel-to-paradigm/
+      - https://www.sessions.edu/notes-on-design/all-about-glitch-pixelsorting/
+      - https://www.doc.gold.ac.uk/creativeprojects/?p=1935
+    tags: [look, glitch, pixel-sorting, video, computer-art]
+    found: 2026-12-06
+    published: 2026-12-06
+  - slug: film-stock-grain-gate-weave
+    title: Film Stock Grain, Gate Weave and Halation
+    status: published
+    part: looks
+    pitch: Make clean digital video read as 16mm or 35mm film with luminance-dependent grain, gate weave, flicker, dust and scratches, and red halation glow around highlights. Grain size, weave, flicker and halation amounts go on faders, and a beat can trigger a burnt-frame flash or a projector stutter.
+    sources:
+      - https://nofilmschool.com/four-elements-film-emulation
+      - https://www.arri.com/en/learn-help/learn-help-camera-system/tools/arri-film-lab
+      - https://aescripts.com/weave-film-emulation-for-after-effects/
+    tags: [look, film, grain, retro, video]
+    found: 2026-12-06
+    published: 2026-12-06
+  - slug: differential-growth-curves
+    title: Differential Growth Curves
+    status: published
+    part: visuals
+    pitch: A closed line that adds points as it stretches and pushes away from its neighbours buckles into coral, brain and leaf-edge folds, as in Nervous System's Floraform and Inconvergent's differential line. Repulsion radius, growth rate and noise on knobs control the fold density, and a beat can trigger a growth burst or a freeze.
+    sources:
+      - https://starts-prize.aec.at/floraform
+      - https://inconvergent.net/2016/shepherding-random-growth
+      - https://parametrichouse.com/differential-growth-2
+    tags: [biology, growth, generative, simulation, lines]
+    found: 2026-12-06
+    published: 2026-12-06
+  - slug: bridget-riley-wave-stripes
+    title: Bridget Riley Wave Stripes
+    status: published
+    part: visuals
+    pitch: Bridget Riley's op-art paintings use rows of simple stripes and curves, shifted by small steps, so the eye sees pulsing waves and flicker. Rebuild her method as a generator of black-white or colour stripe fields with a travelling wave function; wave amplitude, frequency, phase and colour pairs go on MIDI, so the surface swells and shimmers on the beat.
+    sources:
+      - https://www.tate.org.uk/tate-etc/issue-66-summer-2025/true-stripes-bridget-riley
+      - https://artuk.org/discover/stories/bridget-riley-top-of-the-ops
+      - https://en.wikipedia.org/wiki/Bridget_Riley
+    tags: [op-art, art-history, stripes, geometry, wave]
+    found: 2026-12-06
+    published: 2026-12-06

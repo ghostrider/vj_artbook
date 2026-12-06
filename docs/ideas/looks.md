@@ -8,6 +8,8 @@ effects chain of the book. Newest first; maintained by the book-editor agent.
 
 | Idea | Tags | Added |
 |------|------|-------|
+| [Film Stock Grain, Gate Weave and Halation](film-stock-grain-gate-weave.md) | look, film, grain, retro, video | 2026-12-06 |
+| [Pixel Sorting Streaks](pixel-sorting-streaks.md) | look, glitch, pixel-sorting, video, computer-art | 2026-12-06 |
 | [Thermal False-Colour Palettes](thermal-false-colour-palettes.md) | look, false-colour, color-grading, gradient-map, thermal | 2026-11-29 |
 | [ASCII Character Rendering](ascii-character-rendering.md) | look, ascii, text, pixel, retro | 2026-11-29 |
 | [Risograph Overprint and Misregistration](risograph-overprint-misregistration.md) | look, print, risograph, halftone, color | 2026-11-22 |
