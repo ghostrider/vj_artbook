@@ -234,3 +234,80 @@ calls:
     found: 2026-11-30
     status: expired
     notes: "Deadline per Bristol24/7 article; expired. Watch for the 2028 call."
+  - id: single-channel-video-festival-2027
+    title: "Single Channel 2027 International Video Festival: Light (7th open call)"
+    organizer: "Snake House VT"
+    location: "online / Vermont, USA"
+    kind: [video-art]
+    deadline: 2027-01-20
+    fee_or_budget: "Entry fee USD 15 (no waivers); artist fee not stated"
+    url: https://form.jotform.com/263233653139154
+    found: 2026-12-07
+    status: open
+    notes: "Theme Light, all genres. Submit link (Vimeo/YouTube) to a clip of max 3 min (full work up to 20 min), max 2 entries. Deadline 11:59pm ET. Low-effort submission of an existing rendered visual piece; no residency requirement stated."
+  - id: toronto-nuit-blanche-eu-ocad-2026
+    title: "Toronto Nuit Blanche 2026 EU-OCAD Open Call for Projection Artists"
+    organizer: "EU Delegation to Canada / OCAD University"
+    location: "Toronto, Canada"
+    kind: [projection-mapping]
+    deadline: 2026-05-11
+    fee_or_budget: "CAD 6,000 per artwork, travel and production covered"
+    url: https://www.eeas.europa.eu/delegations/canada/toronto-nuit-blanche-2026-eu-ocad-open-call-projection-artists_en
+    found: 2026-12-07
+    status: expired
+    notes: "Expired. EU residents eligible, Resolume/TouchDesigner named. Watch for the 2027 call (spring)."
+  - id: lumo-oulu-2026
+    title: "Lumo Light Festival Oulu 2026 call for proposals"
+    organizer: "Lumo Oulu"
+    location: "Oulu, Finland"
+    kind: [light-art]
+    deadline: 2026-03-13
+    fee_or_budget: "Budget tiers up to over EUR 25,000 per installation"
+    url: https://lumo.ouka.fi/en/news/lumo-2026-call/
+    found: 2026-12-07
+    status: expired
+    notes: "Expired. Watch for the 2027 call."
+  - id: jyvaskyla-city-of-light-2027
+    title: "City of Light Jyvaskyla 2027 open call for light artists"
+    organizer: "City of Jyvaskyla"
+    location: "Jyvaskyla, Finland"
+    kind: [light-art]
+    deadline: null
+    fee_or_budget: null
+    url: https://valonkaupunki.jyvaskyla.fi/en/city-light-jyvaskyla/events/city-light-festival/open-call-light-artists
+    found: 2026-12-07
+    status: ignored
+    notes: "Page says the call opens in January 2027 (festival Sep 2027); no deadline yet. Re-check in January and add then."
+  - id: ilight-future-2027
+    title: "i Light Future 2027 mentorship call"
+    organizer: "i Light Singapore"
+    location: "Singapore"
+    kind: [light-art]
+    deadline: 2027-01-03
+    fee_or_budget: null
+    url: https://www.ilightsingapore.gov.sg/about/2027-i-light-future/
+    found: 2026-12-07
+    status: ignored
+    notes: "Only for students and emerging creatives in Singapore; not eligible."
+  - id: blue-night-nuremberg-2027
+    title: "Die Blaue Nacht Nuernberg 2027 open call"
+    organizer: "Die Blaue Nacht Nuernberg"
+    location: "Nuremberg, Germany"
+    kind: [light-art, av-performance]
+    deadline: 2026-07-31
+    fee_or_budget: null
+    url: https://www.bbk-sachsenanhalt.de/en/?p=38619
+    found: 2026-12-07
+    status: expired
+    notes: "Expired. Listing via BBK Sachsen-Anhalt; watch for the 2029 edition."
+  - id: urban-waters-winterthur-2027
+    title: "Urban Waters 2027 Winterthur"
+    organizer: "ZHdK / City of Winterthur"
+    location: "Winterthur, Switzerland"
+    kind: [light-art]
+    deadline: 2026-09-27
+    fee_or_budget: "Up to CHF 4,000 per artwork"
+    url: https://stadt.winterthur.ch/themen/leben-in-winterthur/kultur/urban-waters/merkblaetter-urban-waters-d-e/ausschreibung-urban-waters-2027-en/download
+    found: 2026-12-07
+    status: expired
+    notes: "Expired; Winterthur-based artists only."
