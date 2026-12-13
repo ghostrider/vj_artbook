@@ -487,3 +487,51 @@ ideas:
     tags: [op-art, art-history, stripes, geometry, wave]
     found: 2026-12-06
     published: 2026-12-06
+  - slug: ben-day-cmyk-halftone
+    title: Ben-Day CMYK Halftone Pop
+    status: published
+    part: looks
+    pitch: Rebuild live footage from rotated cyan, magenta, yellow and black dot screens, the Ben-Day dot look of comics and Roy Lichtenstein's pop paintings. Dot size, screen angles, ink colours and plate offset go on knobs, and a beat can pump the dots from fine print to giant comic dots.
+    sources:
+      - https://en.wikipedia.org/wiki/Ben_Day_process
+      - https://www.moma.org/collection/terms/ben-day-dots
+      - https://alexanderameye.github.io/notes/halftone-shader/
+      - https://derivative.ca/community-post/asset/cmyk-halftone-dot-filter/70288
+    tags: [look, print, halftone, pop-art, color]
+    found: 2026-12-13
+    published: 2026-12-13
+  - slug: crt-shadow-mask-phosphor
+    title: CRT Shadow Mask and Phosphor Glow
+    status: published
+    part: looks
+    pitch: Emulate a cathode-ray tube on any live image with scanlines, RGB shadow-mask triads, phosphor bloom, screen curvature and beam convergence error, as in crt-royale and the libretro shader family. Scanline weight, mask size, bloom and curvature go on faders, and a beat can trigger a degauss wobble or convergence smear. Researcher should find video-art and AV references (for example CRT-based video art).
+    sources:
+      - https://docs.libretro.com/shader/crt_royale/
+      - https://emulation.gametechwiki.com/index.php/CRT_Shaders
+      - https://www.github.com/Cyanilux/URP_RetroCRTShader
+    tags: [look, crt, scanlines, retro, display]
+    found: 2026-12-13
+    published: 2026-12-13
+  - slug: fractal-flame-electric-sheep
+    title: Fractal Flames and Electric Sheep
+    status: published
+    part: visuals
+    pitch: Scott Draves' fractal flames iterate colourful nonlinear function systems with log-density tone mapping, giving glowing, feathery, smoke-like forms; Electric Sheep animates and breeds them across a network. Variation weights, affine transforms and palette on knobs morph the flame continuously, and a BPM-synced genome jump swaps to a new form.
+    sources:
+      - https://en.wikipedia.org/wiki/Fractal_flame
+      - https://en.wikipedia.org/wiki/Electric_Sheep
+      - https://flam3.com/flame_draves.pdf
+    tags: [fractal, math, ifs, generative, particles]
+    found: 2026-12-13
+    published: 2026-12-13
+  - slug: karl-sims-genetic-images
+    title: Karl Sims Genetic Images
+    status: published
+    part: visuals
+    pitch: Karl Sims' 1993 Genetic Images evolve images from random mathematical expression trees, picked by the viewer, in a cross between art history and generative code. Rebuild it as a live expression-tree shader where mutation rate, function set and seed go on MIDI, so the image mutates into a new offspring on the beat.
+    sources:
+      - https://karlsims.com/genetic-images.html
+      - https://www.karlsims.com/papers/InteractiveEvolutionVisualComputer93.pdf
+    tags: [art-history, evolution, generative, shader, computer-art]
+    found: 2026-12-13
+    published: 2026-12-13

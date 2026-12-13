@@ -8,6 +8,8 @@ effects chain of the book. Newest first; maintained by the book-editor agent.
 
 | Idea | Tags | Added |
 |------|------|-------|
+| [Ben-Day CMYK Halftone Pop](ben-day-cmyk-halftone.md) | look, print, halftone, pop-art, color | 2026-12-13 |
+| [CRT Shadow Mask and Phosphor Glow](crt-shadow-mask-phosphor.md) | look, crt, scanlines, retro, display | 2026-12-13 |
 | [Film Stock Grain, Gate Weave and Halation](film-stock-grain-gate-weave.md) | look, film, grain, retro, video | 2026-12-06 |
 | [Pixel Sorting Streaks](pixel-sorting-streaks.md) | look, glitch, pixel-sorting, video, computer-art | 2026-12-06 |
 | [Thermal False-Colour Palettes](thermal-false-colour-palettes.md) | look, false-colour, color-grading, gradient-map, thermal | 2026-11-29 |
