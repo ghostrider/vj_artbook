@@ -23,7 +23,7 @@ calls:
     fee_or_budget: "Technical and financial support from the festival (amount not stated on page)"
     url: https://amsterdamlightfestival.com/en/open-call
     found: 2026-11-16
-    status: open
+    status: expired
     notes: "Worldwide call for light artworks on the canals (festival 25 Nov 2027 - 16 Jan 2028). Existing works accepted; submit a concept via the portal using the template in the Artist Briefing. Fits a UE5/real-time light concept."
   - id: lichtrouten-real-time-2027
     title: "Lichtrouten Open Call Media Art: Real Time"
@@ -133,7 +133,7 @@ calls:
     fee_or_budget: "Entry fee USD 30 (USD 25 each for multiple entries); artist fee not stated; travel/lodging support possible for some categories"
     url: https://currentsnewmedia.org/submission-guidelines-2027/
     found: 2026-11-17
-    status: open
+    status: expired
     notes: "Categories incl. installations, VR/AR/MR, multimedia performance, experimental single-channel video (max 12 min). Submit an online form with work samples (Vimeo/site), images and work statement, e.g. a UE5 real-time installation or AV performance. Deadline 11:59 pm MST."
   - id: are-2027-bratislava
     title: "ARE 2027 (Artistic Research Exhibition) open call"
@@ -144,7 +144,7 @@ calls:
     fee_or_budget: "No application fee; travel/accommodation reimbursed up to EUR 300 per project for artists attending in person"
     url: https://www.ulusofona.pt/en/news/are-2027-open-call
     found: 2026-11-23
-    status: open
+    status: expired
     notes: "Audiovisual or media-based work from artistic research, max 2 years old, any format (single screen, multi-screen, VR). Submit CV, abstract (max 400 words), preview link and technical description (max 120 words) via https://tally.so/r/RG9JMl. Fits a research-driven real-time AV work; notifications January 2027."
   - id: genius-loci-weimar-2026
     title: "Genius Loci Weimar 2026 videomapping competition"
@@ -311,3 +311,47 @@ calls:
     found: 2026-12-07
     status: expired
     notes: "Expired; Winterthur-based artists only."
+  - id: university-future-festival-2027-arts
+    title: "University:Future Festival 2027 Arts Experience:Spaces call"
+    organizer: "University:Future Festival (HFD)"
+    location: "Berlin and Braunschweig, Germany (8-10 Jun 2027)"
+    kind: [light-art, av-performance]
+    deadline: 2027-01-11
+    fee_or_budget: "Free for speakers; fee and travel support not stated"
+    url: https://sessionize.com/universityfuture-festival-2027-arts/
+    found: 2026-12-14
+    status: open
+    notes: "Seeks interactive, hands-on creative offers (installations, interventions, prototypes, XR); open to media artists and independents. Submit title, description and implementation answers via Sessionize, e.g. a real-time interactive UE5 installation. Eligibility and any fee in the full call (festival.hfd.digital), which could not be fetched. Deadline 11:59 PM CET."
+  - id: visions-du-reel-2027
+    title: "Visions du Reel 2027 call for films and projects"
+    organizer: "Visions du Reel"
+    location: "Nyon, Switzerland"
+    kind: [video-art]
+    deadline: 2026-12-15
+    fee_or_budget: "Entry fee CHF 40 (short) / CHF 50 (feature) at final deadline"
+    url: https://www.visionsdureel.ch/en/call-for-entries/
+    found: 2026-12-14
+    status: open
+    notes: "Documentary film festival; premiere rules apply and no immersive or expanded category is listed. Weak fit, only for a finished short documentary-style film."
+  - id: viewpoint-utopos-avallon-2027
+    title: "Viewpoint international video art open call (Utopos Biennale, Avallon)"
+    organizer: "Utopos Biennale"
+    location: "Avallon, France"
+    kind: [video-art]
+    deadline: 2027-03-15
+    fee_or_budget: "No fee, no honorarium or production funding"
+    url: https://utopos-biennale.net/viewpoint.html
+    found: 2026-12-14
+    status: ignored
+    notes: "Only for artists with personal experience of migration or displacement; 30 s-3 min videos for 20 GPS locations. Eligibility unconfirmed for Uli; unpaid."
+  - id: prohelvetia-production-grant
+    title: "Pro Helvetia Production Grant (visual arts)"
+    organizer: "Pro Helvetia"
+    location: "Switzerland"
+    kind: [residency]
+    deadline: 2027-09-01
+    fee_or_budget: "Up to CHF 25,000"
+    url: https://prohelvetia.ch/en/find-support/production-grant/
+    found: 2026-12-14
+    status: ignored
+    notes: "Next deadline 1 Sep 2027 (opens 1 Jul). Requires cross-regionally established practice; digital/media art eligibility not confirmed. Re-check in mid-2027."
