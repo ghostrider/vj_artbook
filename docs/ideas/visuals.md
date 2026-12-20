@@ -8,6 +8,8 @@ first; maintained by the book-editor agent.
 
 | Idea | Tags | Added |
 |------|------|-------|
+| [Magnetic Pendulum Fractal Basins](magnetic-pendulum-fractal-basins.md) | math, chaos, fractal, physics, shader | 2026-12-20 |
+| [Flow Field Curves](tyler-hobbs-flow-fields.md) | generative, noise, lines, flow, computer-art | 2026-12-20 |
 | [Karl Sims Genetic Images](karl-sims-genetic-images.md) | art-history, evolution, generative, shader, computer-art | 2026-12-13 |
 | [Fractal Flames and Electric Sheep](fractal-flame-electric-sheep.md) | fractal, math, ifs, generative, particles | 2026-12-13 |
 | [Bridget Riley Wave Stripes](bridget-riley-wave-stripes.md) | op-art, art-history, stripes, geometry, wave | 2026-12-06 |

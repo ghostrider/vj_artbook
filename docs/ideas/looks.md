@@ -8,6 +8,8 @@ effects chain of the book. Newest first; maintained by the book-editor agent.
 
 | Idea | Tags | Added |
 |------|------|-------|
+| [Anaglyph Red-Cyan 3D](anaglyph-red-cyan-3d.md) | look, anaglyph, stereo, 3d, color | 2026-12-20 |
+| [Rotoscope Pencil-Sketch Outline](rotoscope-pencil-sketch-outline.md) | look, rotoscope, line-art, music-video, animation | 2026-12-20 |
 | [Ben-Day CMYK Halftone Pop](ben-day-cmyk-halftone.md) | look, print, halftone, pop-art, color | 2026-12-13 |
 | [CRT Shadow Mask and Phosphor Glow](crt-shadow-mask-phosphor.md) | look, crt, scanlines, retro, display | 2026-12-13 |
 | [Film Stock Grain, Gate Weave and Halation](film-stock-grain-gate-weave.md) | look, film, grain, retro, video | 2026-12-06 |

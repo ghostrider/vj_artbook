@@ -535,3 +535,50 @@ ideas:
     tags: [art-history, evolution, generative, shader, computer-art]
     found: 2026-12-13
     published: 2026-12-13
+  - slug: rotoscope-pencil-sketch-outline
+    title: Rotoscope Pencil-Sketch Outline
+    status: published
+    part: looks
+    pitch: Turn live footage into hand-traced pencil line work with wobbling outlines, hatched shading and flat colour fills, the look of a-ha's Take On Me video, made by rotoscoping live action frame by frame. Live, an edge-detect plus posterise chain with line jitter at a low frame rate gives the boiling-line feel; line weight, jitter rate, fill and a sketch-to-photo crossfade go on faders and the beat.
+    sources:
+      - https://animationmagazine.net/2022/04/take-on-me-revisiting-the-making-of-a-has-trailblazing-animated-music-video
+      - https://www.irishtimes.com/culture/music/a-ha-how-we-made-take-on-me-and-the-famous-video-1.4064051
+      - https://beforesandafters.com/2020/02/20/a-has-rotoscoped-1985-music-video-for-take-on-me-has-been-watched-a-lot
+    tags: [look, rotoscope, line-art, music-video, animation]
+    found: 2026-12-20
+    published: 2026-12-20
+  - slug: anaglyph-red-cyan-3d
+    title: Anaglyph Red-Cyan 3D
+    status: published
+    part: looks
+    pitch: Split any image into red and cyan channels with a horizontal offset (or a depth-map-driven one) so it pops out of the screen with cheap paper glasses, and without glasses it reads as a colour-fringed ghost image. Parallax depth, channel colours and per-channel offset go on knobs and a beat can punch the image toward the viewer. Researcher should find artists, films and AV sets that use anaglyph deliberately.
+    sources:
+      - https://en.wikipedia.org/wiki/Anaglyph_3D
+      - https://www.github.com/jdeboi/p5.anaglyph
+      - https://wiki.videolan.org/Documentation:Modules/anaglyph
+    tags: [look, anaglyph, stereo, 3d, color]
+    found: 2026-12-20
+    published: 2026-12-20
+  - slug: tyler-hobbs-flow-fields
+    title: Flow Field Curves
+    status: published
+    part: visuals
+    pitch: Thousands of curves follow a smooth noise-driven angle field, laid down like combed hair or wind-swept grass, as in Tyler Hobbs' flow-field essay and his Fidenza series. Noise scale, field rotation, step length and line count on knobs bend the whole field, and a beat can re-seed the noise or snap the angles into a grid.
+    sources:
+      - https://tylerxhobbs.com/words/flow-fields
+      - https://unframed.lacma.org/node/3685
+    tags: [generative, noise, lines, flow, computer-art]
+    found: 2026-12-20
+    published: 2026-12-20
+  - slug: magnetic-pendulum-fractal-basins
+    title: Magnetic Pendulum Fractal Basins
+    status: published
+    part: visuals
+    pitch: A pendulum swinging over several magnets ends at one of them, and colouring each start point by its final magnet gives intricate fractal basins with spiral arms. Magnet positions, friction and pendulum height on knobs warp the basin map in real time, and audio can move the magnets so the pattern swirls and re-forms.
+    sources:
+      - https://gauss.math.yale.edu/fractals/Labs/MagPendulumLab/MagPendulumLab.html
+      - https://faculty.tru.ca/rtaylor/pendmag/index.html
+      - https://arxiv.org/pdf/2504.01580
+    tags: [math, chaos, fractal, physics, shader]
+    found: 2026-12-20
+    published: 2026-12-20
