@@ -582,3 +582,49 @@ ideas:
     tags: [math, chaos, fractal, physics, shader]
     found: 2026-12-20
     published: 2026-12-20
+  - slug: sabattier-solarisation
+    title: Sabattier Solarisation
+    status: published
+    part: looks
+    pitch: Partly invert the tones of live footage, as in the darkroom Sabattier effect of Man Ray and Lee Miller and Richard Avedon's 1967 solarised Beatles portraits, so faces turn metallic with bright contour lines. The tone-curve fold point, edge glow and colour mapping go on faders, and sweeping the fold on the beat makes the image flip between positive and negative.
+    sources:
+      - https://vmfa.museum/learn/resources/man-ray-solarization
+      - https://tate.org.uk/art/art-terms/s/solarisation
+      - https://api.vam.ac.uk/v2/object/O88629
+    tags: [look, solarisation, photography, color, surrealism]
+    found: 2026-12-27
+    published: 2026-12-27
+  - slug: mclaren-stroboscopic-echo
+    title: McLaren Stroboscopic Echo
+    status: published
+    part: looks
+    pitch: Repeat a moving figure as a fan of delayed copies against black, as Norman McLaren did with optical step-and-repeat printing in Pas de deux (1968), so a dancer unfolds into a chain of glowing silhouettes and folds back when still. Echo count, frame delay, decay and rim contrast go on knobs, with the delay locked to BPM.
+    sources:
+      - https://en.wikipedia.org/wiki/Pas_de_deux_(film)
+      - https://nfb.ca/distribution/film/pas_de_deux
+    tags: [look, echo, film, dance, silhouette]
+    found: 2026-12-27
+    published: 2026-12-27
+  - slug: wilfred-lumia-light
+    title: Wilfred Lumia Light Compositions
+    status: published
+    part: visuals
+    pitch: Thomas Wilfred's Lumia are slowly unfolding, aurora-like veils of coloured light on black, played from his Clavilux light organs from the 1920s on. Rebuild them as a generator of rotating virtual reflectors and colour wheels, with rotation speeds, fold depth and palette on MIDI, for a slow, deep layer that swells with pads.
+    sources:
+      - https://americanart.si.edu/exhibitions/archive/2017/lumia
+      - https://en.wikipedia.org/wiki/Thomas_Wilfred
+      - https://hyperallergic.com/thomas-wilfred-lumia/
+    tags: [light-art, art-history, color-organ, visual-music, ambient]
+    found: 2026-12-27
+    published: 2026-12-27
+  - slug: black-hole-gravitational-lensing
+    title: Black Hole Gravitational Lensing
+    status: published
+    part: visuals
+    pitch: A shader bends light around a black hole, so a star field smears into Einstein rings and the glowing accretion disc arches over and under the shadow. Camera orbit, mass, disc temperature and Doppler shift go on knobs, and a kick can send a flare or ripple through the disc.
+    sources:
+      - https://ebruneton.github.io/black_hole_shader/
+      - https://arxiv.org/pdf/2010.08735
+    tags: [astronomy, physics, relativity, raymarching, shader]
+    found: 2026-12-27
+    published: 2026-12-27

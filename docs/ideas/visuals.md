@@ -8,6 +8,8 @@ first; maintained by the book-editor agent.
 
 | Idea | Tags | Added |
 |------|------|-------|
+| [Wilfred Lumia Light Compositions](wilfred-lumia-light.md) | light-art, art-history, color-organ, visual-music, ambient | 2026-12-27 |
+| [Black Hole Gravitational Lensing](black-hole-gravitational-lensing.md) | astronomy, physics, relativity, raymarching, shader | 2026-12-27 |
 | [Magnetic Pendulum Fractal Basins](magnetic-pendulum-fractal-basins.md) | math, chaos, fractal, physics, shader | 2026-12-20 |
 | [Flow Field Curves](tyler-hobbs-flow-fields.md) | generative, noise, lines, flow, computer-art | 2026-12-20 |
 | [Karl Sims Genetic Images](karl-sims-genetic-images.md) | art-history, evolution, generative, shader, computer-art | 2026-12-13 |

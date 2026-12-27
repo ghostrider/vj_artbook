@@ -8,6 +8,8 @@ effects chain of the book. Newest first; maintained by the book-editor agent.
 
 | Idea | Tags | Added |
 |------|------|-------|
+| [Sabattier Solarisation](sabattier-solarisation.md) | look, solarisation, photography, color, surrealism | 2026-12-27 |
+| [McLaren Stroboscopic Echo](mclaren-stroboscopic-echo.md) | look, echo, film, dance, silhouette | 2026-12-27 |
 | [Anaglyph Red-Cyan 3D](anaglyph-red-cyan-3d.md) | look, anaglyph, stereo, 3d, color | 2026-12-20 |
 | [Rotoscope Pencil-Sketch Outline](rotoscope-pencil-sketch-outline.md) | look, rotoscope, line-art, music-video, animation | 2026-12-20 |
 | [Ben-Day CMYK Halftone Pop](ben-day-cmyk-halftone.md) | look, print, halftone, pop-art, color | 2026-12-13 |
