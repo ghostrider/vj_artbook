@@ -25,6 +25,7 @@ calls:
     found: 2026-11-16
     status: expired
     notes: "Worldwide call for light artworks on the canals (festival 25 Nov 2027 - 16 Jan 2028). Existing works accepted; submit a concept via the portal using the template in the Artist Briefing. Fits a UE5/real-time light concept."
+
   - id: lichtrouten-real-time-2027
     title: "Lichtrouten Open Call Media Art: Real Time"
     organizer: "Lichtrouten"
@@ -36,6 +37,7 @@ calls:
     found: 2026-11-16
     status: expired
     notes: "Facade projection call, exhibition 11-20 Mar 2027. Expired."
+
   - id: faro-videomapping-2026
     title: "Faro International Videomapping Festival 2026"
     organizer: "Algarve Design Meeting / UAlg"
@@ -47,6 +49,7 @@ calls:
     found: 2026-11-16
     status: expired
     notes: "Expired. Check for the 2027 edition."
+
   - id: reykjavik-winter-lights-2027
     title: "Winter Lights Festival 2027 light art competition"
     organizer: "City of Reykjavik"
@@ -58,6 +61,7 @@ calls:
     found: 2026-11-16
     status: expired
     notes: "Open to anyone incl. computer scientists. Expired 2026-11-15."
+
   - id: imaginarius-2027
     title: "Imaginarius 2027 international open call"
     organizer: "Imaginarius"
@@ -69,6 +73,7 @@ calls:
     found: 2026-11-16
     status: expired
     notes: "Street arts festival 20-22 May 2027. Deadline per BBK Sachsen-Anhalt listing; official page not fetched. Expired."
+
   - id: copenhagen-light-festival-2027
     title: "Copenhagen Light Festival 2027 call"
     organizer: "Copenhagen Light Festival"
@@ -80,6 +85,7 @@ calls:
     found: 2026-11-16
     status: expired
     notes: "Expired. Listing on BBK Sachsen-Anhalt; official site not located."
+
   - id: emap-residency-2027
     title: "European Media Art Platform (EMAP) Residency 2027"
     organizer: "EMARE / EMAP"
@@ -91,6 +97,7 @@ calls:
     found: 2026-11-16
     status: expired
     notes: "Expired 2026-11-06. Listing via On the Move; check 2028 call."
+
   - id: ctm-in-listening-2027
     title: "CTM 2027 In Listening open call"
     organizer: "CTM Festival"
@@ -102,6 +109,7 @@ calls:
     found: 2026-11-16
     status: expired
     notes: "Sound-art focus, no video. Expired."
+
   - id: mutek-montreal-2026
     title: "MUTEK Montreal 2026 call for projects"
     organizer: "MUTEK"
@@ -113,6 +121,7 @@ calls:
     found: 2026-11-16
     status: expired
     notes: "AV performance call. Expired; watch for the 2027 call."
+
   - id: rendr-festival-2026-ava
     title: "RENDR Festival 2026 Audio Visual Art Open Call"
     organizer: "RENDR Festival"
@@ -124,6 +133,7 @@ calls:
     found: 2026-11-16
     status: expired
     notes: "Expired. Watch for the 2027 edition."
+
   - id: currents-2027-santa-fe
     title: "CURRENTS 2027 Art & Technology Festival artist submissions"
     organizer: "CURRENTS New Media (Santa Fe)"
@@ -135,6 +145,7 @@ calls:
     found: 2026-11-17
     status: expired
     notes: "Categories incl. installations, VR/AR/MR, multimedia performance, experimental single-channel video (max 12 min). Submit an online form with work samples (Vimeo/site), images and work statement, e.g. a UE5 real-time installation or AV performance. Deadline 11:59 pm MST."
+
   - id: are-2027-bratislava
     title: "ARE 2027 (Artistic Research Exhibition) open call"
     organizer: "WIRE by FilmEU / Academy of Performing Arts Bratislava (VSMU)"
@@ -146,6 +157,7 @@ calls:
     found: 2026-11-23
     status: expired
     notes: "Audiovisual or media-based work from artistic research, max 2 years old, any format (single screen, multi-screen, VR). Submit CV, abstract (max 400 words), preview link and technical description (max 120 words) via https://tally.so/r/RG9JMl. Fits a research-driven real-time AV work; notifications January 2027."
+
   - id: genius-loci-weimar-2026
     title: "Genius Loci Weimar 2026 videomapping competition"
     organizer: "Genius Loci Weimar"
@@ -157,6 +169,7 @@ calls:
     found: 2026-11-23
     status: expired
     notes: "Expired. Watch for the 2027 call (typically spring)."
+
   - id: emaf-40-2027
     title: "European Media Art Festival (EMAF) No. 40 call for entries"
     organizer: "EMAF"
@@ -168,6 +181,7 @@ calls:
     found: 2026-11-23
     status: expired
     notes: "Closed early on 2026-11-19 after reaching 2,200 entries."
+
   - id: sat-dome-residency-2027-2028
     title: "SAT Dome Production Residency 2027-2028"
     organizer: "Societe des arts technologiques (SAT)"
@@ -179,6 +193,7 @@ calls:
     found: 2026-11-23
     status: expired
     notes: "Dome residency (immersive audio/video). Expired; watch for the next call."
+
   - id: basel-film-medienkunst-2026-12
     title: "Basel-Stadt/Baselland Fachausschuss Film und Medienkunst"
     organizer: "Kanton Basel-Stadt / Basel-Landschaft"
@@ -188,8 +203,9 @@ calls:
     fee_or_budget: "Production grants, amounts per project not stated"
     url: https://www.bs.ch/pd/kultur/kulturfoerderung/projekt-und-programmfoerderung/film-und-medienkunst
     found: 2026-11-23
-    status: ignored
+    status: expired
     notes: "Funds video art and interactive art, but residency requirement (Basel region) not confirmed and Uli is in Schaffhausen. Next dates 1 Apr 2027, 4 Aug 2027."
+
   - id: ilight-singapore-2027
     title: "i Light Singapore 2027 open call"
     organizer: "i Light Singapore"
@@ -199,8 +215,9 @@ calls:
     fee_or_budget: null
     url: https://www.ilightsingapore.gov.sg/about/2027-open-call/
     found: 2026-11-23
-    status: ignored
+    status: expired
     notes: "Listing says artists and creatives across Asia only; not eligible. Official page not fetched."
+
   - id: ssa-mapping-festival-2026
     title: "SSA Mapping Festival 2026 international open call"
     organizer: "SSA Mapping Festival"
@@ -212,6 +229,7 @@ calls:
     found: 2026-11-30
     status: expired
     notes: "Worldwide projection-mapping call, expired 2026-11-02. Listing via ArtRabbit; official site not located. Watch for next edition."
+
   - id: goetz-medienkunstpreis-2027
     title: "Sammlung Goetz Medienkunstpreis 2027"
     organizer: "Sammlung Goetz / Akademie der Bildenden Kuenste Muenchen"
@@ -221,8 +239,9 @@ calls:
     fee_or_budget: "EUR 5,000 incl. production"
     url: https://www.sammlung-goetz.de/assets/sammlung-goetz/Bilder_und_Dokumente/News/2026/Ausschreibung_Medienkunstpreis_2027_EN.pdf
     found: 2026-11-30
-    status: ignored
+    status: expired
     notes: "Only for Munich Academy students and recent graduates; expired 2026-11-20."
+
   - id: bristol-light-festival-2027
     title: "Bristol Light Festival 2027 call for artists"
     organizer: "Bristol Light Festival"
@@ -234,6 +253,7 @@ calls:
     found: 2026-11-30
     status: expired
     notes: "Deadline per Bristol24/7 article; expired. Watch for the 2028 call."
+
   - id: single-channel-video-festival-2027
     title: "Single Channel 2027 International Video Festival: Light (7th open call)"
     organizer: "Snake House VT"
@@ -245,6 +265,7 @@ calls:
     found: 2026-12-07
     status: open
     notes: "Theme Light, all genres. Submit link (Vimeo/YouTube) to a clip of max 3 min (full work up to 20 min), max 2 entries. Deadline 11:59pm ET. Low-effort submission of an existing rendered visual piece; no residency requirement stated."
+
   - id: toronto-nuit-blanche-eu-ocad-2026
     title: "Toronto Nuit Blanche 2026 EU-OCAD Open Call for Projection Artists"
     organizer: "EU Delegation to Canada / OCAD University"
@@ -256,6 +277,7 @@ calls:
     found: 2026-12-07
     status: expired
     notes: "Expired. EU residents eligible, Resolume/TouchDesigner named. Watch for the 2027 call (spring)."
+
   - id: lumo-oulu-2026
     title: "Lumo Light Festival Oulu 2026 call for proposals"
     organizer: "Lumo Oulu"
@@ -267,6 +289,7 @@ calls:
     found: 2026-12-07
     status: expired
     notes: "Expired. Watch for the 2027 call."
+
   - id: jyvaskyla-city-of-light-2027
     title: "City of Light Jyvaskyla 2027 open call for light artists"
     organizer: "City of Jyvaskyla"
@@ -277,7 +300,8 @@ calls:
     url: https://valonkaupunki.jyvaskyla.fi/en/city-light-jyvaskyla/events/city-light-festival/open-call-light-artists
     found: 2026-12-07
     status: ignored
-    notes: "Page says the call opens in January 2027 (festival Sep 2027); no deadline yet. Re-check in January and add then."
+    notes: "Page says the call opens in January 2027 (festival Sep 2027); no deadline yet. Re-check in January and add then. Page could not be re-fetched on 2026-12-28."
+
   - id: ilight-future-2027
     title: "i Light Future 2027 mentorship call"
     organizer: "i Light Singapore"
@@ -289,6 +313,7 @@ calls:
     found: 2026-12-07
     status: ignored
     notes: "Only for students and emerging creatives in Singapore; not eligible."
+
   - id: blue-night-nuremberg-2027
     title: "Die Blaue Nacht Nuernberg 2027 open call"
     organizer: "Die Blaue Nacht Nuernberg"
@@ -300,6 +325,7 @@ calls:
     found: 2026-12-07
     status: expired
     notes: "Expired. Listing via BBK Sachsen-Anhalt; watch for the 2029 edition."
+
   - id: urban-waters-winterthur-2027
     title: "Urban Waters 2027 Winterthur"
     organizer: "ZHdK / City of Winterthur"
@@ -311,6 +337,7 @@ calls:
     found: 2026-12-07
     status: expired
     notes: "Expired; Winterthur-based artists only."
+
   - id: university-future-festival-2027-arts
     title: "University:Future Festival 2027 Arts Experience:Spaces call"
     organizer: "University:Future Festival (HFD)"
@@ -322,6 +349,7 @@ calls:
     found: 2026-12-14
     status: open
     notes: "Seeks interactive, hands-on creative offers (installations, interventions, prototypes, XR); open to media artists and independents. Submit title, description and implementation answers via Sessionize, e.g. a real-time interactive UE5 installation. Eligibility and any fee in the full call (festival.hfd.digital), which could not be fetched. Deadline 11:59 PM CET."
+
   - id: visions-du-reel-2027
     title: "Visions du Reel 2027 call for films and projects"
     organizer: "Visions du Reel"
@@ -333,6 +361,7 @@ calls:
     found: 2026-12-14
     status: expired
     notes: "Documentary film festival; premiere rules apply and no immersive or expanded category is listed. Weak fit, only for a finished short documentary-style film."
+
   - id: viewpoint-utopos-avallon-2027
     title: "Viewpoint international video art open call (Utopos Biennale, Avallon)"
     organizer: "Utopos Biennale"
@@ -344,6 +373,7 @@ calls:
     found: 2026-12-14
     status: ignored
     notes: "Only for artists with personal experience of migration or displacement; 30 s-3 min videos for 20 GPS locations. Eligibility unconfirmed for Uli; unpaid."
+
   - id: prohelvetia-production-grant
     title: "Pro Helvetia Production Grant (visual arts)"
     organizer: "Pro Helvetia"
@@ -355,6 +385,7 @@ calls:
     found: 2026-12-14
     status: ignored
     notes: "Next deadline 1 Sep 2027 (opens 1 Jul). Requires cross-regionally established practice; digital/media art eligibility not confirmed. Re-check in mid-2027."
+
   - id: video-mapping-awards-2027-lille
     title: "Video Mapping Awards 2027 (Video Mapping Festival / Rencontres Audiovisuelles)"
     organizer: "Rencontres Audiovisuelles"
@@ -366,6 +397,7 @@ calls:
     found: 2026-12-21
     status: open
     notes: "International call; submit a video capture of an existing mapping work made in 2026 (publicly shown in 2026, max 30 min; screens or simple light installations do not qualify). Emerging artist prize for under 3 years of mapping experience. Download the awards call PDF from the official page for the fee and form. Contest category cancelled this edition."
+
   - id: video-mapping-residency-lille-2027
     title: "Video Mapping Residency Lille 2027 (creation residency)"
     organizer: "Rencontres Audiovisuelles"
@@ -377,6 +409,7 @@ calls:
     found: 2026-12-21
     status: expired
     notes: "Expired 2026-11-30. Watch for the 2028 residency call."
+
   - id: haus-medienkunst-stipendium-2027
     title: "Stiftung Niedersachsen Grant for Media Art 2027 (Haus fuer Medienkunst Oldenburg)"
     organizer: "Haus fuer Medienkunst Oldenburg / Stiftung Niedersachsen"
@@ -388,6 +421,7 @@ calls:
     found: 2026-12-21
     status: open
     notes: "Individual artists or groups (no students or institutions), online application only, English or German, 23:59 CET. Upload opens 19 Dec 2026. Submit a project outline with technical means, rough budget and financing plan, e.g. a real-time UE5/Resolume AV work. Compulsory residency of at least 1 month in Oldenburg."
+
   - id: schaufler-residency-dresden-2027
     title: "Schaufler Residency TU Dresden 2027"
     organizer: "TU Dresden Kustodie"
@@ -399,6 +433,7 @@ calls:
     found: 2026-12-21
     status: expired
     notes: "Expired 2026-11-09. Media art residency; watch for the 2028 call."
+
   - id: vlx8-vastlab-2027
     title: "VLX8 VASTLAB Experimental 2027"
     organizer: "VASTLab"
@@ -410,14 +445,171 @@ calls:
     found: 2026-12-21
     status: expired
     notes: "Expired 2026-11-30 (regular deadline)."
+
   - id: berchinale-licht-kunst-2027
     title: "Berchinale Licht & Kunst 2027 open call (IGBK)"
     organizer: "Berchinale / IGBK"
     location: "Berching, Germany (17-18 Sep 2027)"
     kind: [light-art, projection-mapping]
     deadline: 2027-03-15
-    fee_or_budget: null
-    url: https://www.berchinale.de
+    fee_or_budget: "Flat fee for selected projects: EUR 1,000 (mapping) / EUR 2,000 (light object); no travel, material or technology costs"
+    url: https://www.berching.de/berchinale/opencall/
     found: 2026-12-21
+    status: open
+    notes: "Verified on the city page 2026-12-28. Facade mapping (3-7 min, min 1920x1080) on the Meteora building and/or a light object; email form, description, sketches and technical needs to berchinale@berching.de. A finished work is not required."
+
+  - id: dome-fest-west-2027
+    title: "Dome Fest West 2027 (fulldome festival, final deadline)"
+    organizer: "Dome Fest West"
+    location: "Boulder, Colorado, USA (24-25 Apr 2027)"
+    kind: [av-performance, vj]
+    deadline: 2027-01-08
+    fee_or_budget: "Entry fee (final): USD 25 live performance / interactive, USD 30 short film; selections get an All-Access pass"
+    url: https://www.domefestwest.com/boulder2027-submit
+    found: 2026-12-28
+    status: open
+    notes: "Live Dome Experience category for real-time performances and visualisations, works made after 1 Jan 2025; submit via FilmFreeway, e.g. a UE5 or Resolume dome piece. Travel support not stated."
+
+  - id: intervals-2027
+    title: "INTERVALS 2027 International Multimedia Art Festival open call"
+    organizer: "INTERVALS Festival"
+    location: "Nizhny Novgorod, Russia (29 Apr - 3 May 2027)"
+    kind: [av-performance, light-art, video-art]
+    deadline: 2027-01-10
+    fee_or_budget: "AV performance RUB 150,000 per team; installation RUB 200,000; travel and accommodation for two"
+    url: https://intervalsfest.com/en/open-call
+    found: 2026-12-28
+    status: open
+    notes: "AV performance (30-40 min, in person), installation and digital art; theme Second Nature. Held in Russia: check travel advice and whether payment is feasible from Switzerland before applying. Full rules PDF not read."
+
+  - id: tokyo-lights-mapping-2027
+    title: "TOKYO LIGHTS 2027 International Projection Mapping Competition"
+    organizer: "TOKYO LIGHTS"
+    location: "Tokyo, Japan (festival 22-30 May 2027)"
+    kind: [projection-mapping]
+    deadline: 2027-01-31
+    fee_or_budget: "Entry fee and prizes not stated in the release"
+    url: https://prnewswire.com/news-releases/festival-of-light-tokyo-lights-2027-confirmed-for-may-2027--call-for-entries-now-open-for-the-international-projection-mapping-competition-302969123.html
+    found: 2026-12-28
+    status: open
+    notes: "Theme SPARKLE, entries 2:30-3:00 min, deadline 23:59 JST. Link is the organizer press release; guidelines are on tokyolights.jp (not fetched)."
+
+  - id: fulldome-festival-brno-2027
+    title: "Fulldome Festival Brno 2027 show submission"
+    organizer: "Fulldome Festival Brno"
+    location: "Brno, Czechia (1-3 Jun 2027)"
+    kind: [video-art]
+    deadline: 2027-02-28
+    fee_or_budget: "Submission fee not stated"
+    url: https://www.fulldomefestivalbrno.com/
+    found: 2026-12-28
+    status: open
+    notes: "Pre-rendered dome shows (2D produced after 1 Jan 2026, 3D after 1 Jan 2022); educational shows preferred, so a moderate fit for a finished dome piece."
+
+  - id: prix-ars-electronica-2027
+    title: "Prix Ars Electronica 2027"
+    organizer: "Ars Electronica"
+    location: "Linz, Austria"
+    kind: [av-performance]
+    deadline: 2027-03-03
+    fee_or_budget: "Free entry; Golden Nica EUR 10,000 per category"
+    url: https://ars.electronica.art/prix/en/opencall/
+    found: 2026-12-28
+    status: open
+    notes: "Opens 7 Jan 2027, deadline 5 PM CET. Category Music, Sound and Performance suits a live AV work made or significantly updated in the past two years. Animation and Installation categories return in 2028."
+
+  - id: rencontres-internationales-2027
+    title: "Les Rencontres Internationales Paris/Berlin call (first part)"
+    organizer: "Les Rencontres Internationales"
+    location: "Paris, France (Nov 2027) and Berlin, Germany (Jun 2028)"
+    kind: [video-art, av-performance]
+    deadline: 2027-03-12
+    fee_or_budget: "Main programme free; separate Moving Image Art Prize has a FilmFreeway fee (amount not stated)"
+    url: https://art-action.org/call
+    found: 2026-12-28
+    status: open
+    notes: "Experimental video, installations, 360/VR and multimedia performance made 2025-2027, not yet shown in the Paris region; submit via the online form."
+
+  - id: cannes-immersive-2027
+    title: "Festival de Cannes Immersive Competition 2027"
+    organizer: "Festival de Cannes"
+    location: "Cannes, France"
+    kind: [projection-mapping]
+    deadline: 2027-01-08
+    fee_or_budget: null
+    url: https://competitionimmersive.festival-cannes.com/2026/11/ouverture-des-appels-a-participation-pour-la-competition-immersive-et-le-marche-immersif-2027/
+    found: 2026-12-28
     status: ignored
-    notes: "Deadline 2027-03-15 seen only on an aggregator (opencallartist.com); berchinale.de could not be fetched (permission not granted). Verify the official page, then set open."
+    notes: "Deadline seen only in trade press (sonovision.com); official page could not be fetched. XR and video-mapping projects; verify before applying."
+
+  - id: mutek-montreal-2027
+    title: "MUTEK Montreal 2027 call for projects"
+    organizer: "MUTEK"
+    location: "Montreal, Canada"
+    kind: [av-performance]
+    deadline: 2027-01-24
+    fee_or_budget: null
+    url: https://montreal.mutek.org/en/news/call-for-projects-2027
+    found: 2026-12-28
+    status: ignored
+    notes: "Only Canadian or Indigenous artists and residents of Canada; not eligible."
+
+  - id: filmstiftung-zh-digitale-kultur-2027
+    title: "Zuercher Filmstiftung Digitale Kultur"
+    organizer: "Zuercher Filmstiftung"
+    location: "Zurich, Switzerland"
+    kind: [video-art]
+    deadline: 2027-03-01
+    fee_or_budget: "Up to CHF 150,000 per project"
+    url: https://filmstiftung.ch/digitale-kultur/
+    found: 2026-12-28
+    status: ignored
+    notes: "Only studios and organisations based in canton Zurich for at least one year."
+
+  - id: schaffhausen-foerderbeitraege-2027
+    title: "Canton and City of Schaffhausen Foerderbeitraege 2027 / Atelier stipend Berlin 2028"
+    organizer: "Fachstelle Kultur Schaffhausen"
+    location: "Schaffhausen, Switzerland"
+    kind: [residency]
+    deadline: null
+    fee_or_budget: "2026 round: CHF 160,000 total; Berlin stipend CHF 2,200 per month"
+    url: https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Verwaltung/Erziehungsdepartement/Fachstelle-Kultur-3476-DE.html
+    found: 2026-12-28
+    status: ignored
+    notes: "2027 dates not published yet (2026 round closed 28 Feb 2026, stipend 31 Mar 2026). Re-check in January; very relevant for Uli."
+
+  - id: lilu-lucerne-2027
+    title: "LILU Light Festival Lucerne 2027 call for projects"
+    organizer: "LILU"
+    location: "Lucerne, Switzerland"
+    kind: [light-art, projection-mapping]
+    deadline: 2026-04-30
+    fee_or_budget: null
+    url: https://lichtfestivalluzern.ch/wp-content/uploads/2026/03/lilu27_call-for-projects_EN.pdf
+    found: 2026-12-28
+    status: expired
+    notes: "Expired. Watch for the 2028 call (about spring 2027)."
+
+  - id: schlossmediale-werdenberg-2027
+    title: "Schlossmediale Werdenberg 2027 open call"
+    organizer: "Schlossmediale"
+    location: "Werdenberg, Switzerland"
+    kind: [residency, av-performance]
+    deadline: 2026-10-18
+    fee_or_budget: "CHF 4,000 grant plus expenses"
+    url: https://schlossmediale.ch/festival-schlossmediale/ausstellung/open-call-2027-en
+    found: 2026-12-28
+    status: expired
+    notes: "Expired. Watch for the 2028 call."
+
+  - id: transmediale-residency-2027
+    title: "transmediale Digital Art Residency 2027 (with Pro Helvetia)"
+    organizer: "transmediale"
+    location: "Berlin, Germany"
+    kind: [residency]
+    deadline: 2026-08-28
+    fee_or_budget: null
+    url: https://transmediale.de/en/news/open-calls-for-residents-2027
+    found: 2026-12-28
+    status: expired
+    notes: "Expired. One place for Swiss-based artists; watch for the 2028 call (summer 2027)."
