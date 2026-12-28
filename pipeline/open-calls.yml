@@ -295,12 +295,12 @@ calls:
     organizer: "City of Jyvaskyla"
     location: "Jyvaskyla, Finland"
     kind: [light-art]
-    deadline: null
-    fee_or_budget: null
+    deadline: 2027-01-24
+    fee_or_budget: "Not stated; applicants submit a budget on the organizer's template"
     url: https://valonkaupunki.jyvaskyla.fi/en/city-light-jyvaskyla/events/city-light-festival/open-call-light-artists
     found: 2026-12-07
-    status: ignored
-    notes: "Page says the call opens in January 2027 (festival Sep 2027); no deadline yet. Re-check in January and add then. Page could not be re-fetched on 2026-12-28."
+    status: open
+    notes: "Open, verified 2026-12-28. Festival 24 Sep - 2 Oct 2027. Deadline 23:59 UTC+2. Cognito form with budget .xlsx and PDF presentation incl. technical sheet; questions answered 11-15 Jan 2027."
 
   - id: ilight-future-2027
     title: "i Light Future 2027 mentorship call"
@@ -488,11 +488,11 @@ calls:
     location: "Tokyo, Japan (festival 22-30 May 2027)"
     kind: [projection-mapping]
     deadline: 2027-01-31
-    fee_or_budget: "Entry fee and prizes not stated in the release"
-    url: https://prnewswire.com/news-releases/festival-of-light-tokyo-lights-2027-confirmed-for-may-2027--call-for-entries-now-open-for-the-international-projection-mapping-competition-302969123.html
+    fee_or_budget: "No entry fee mentioned; Gold JPY 2,000,000, Silver 1,000,000, Bronze 500,000, Audience 300,000; finalists get travel and stay support for one"
+    url: https://tokyolights.jp/en/competition/guideline/
     found: 2026-12-28
     status: open
-    notes: "Theme SPARKLE, entries 2:30-3:00 min, deadline 23:59 JST. Link is the organizer press release; guidelines are on tokyolights.jp (not fetched)."
+    notes: "Verified on official guidelines 2026-12-28. Theme SPARKLE. Register by 31 Jan 2027 23:59 JST; PDF proposal (max 9 pages) and 30-60 s concept video by 7 Feb 2027; finalists deliver a 2:30-3:00 min work by 28 Apr 2027. Open worldwide, no age or nationality limits."
 
   - id: fulldome-festival-brno-2027
     title: "Fulldome Festival Brno 2027 show submission"
@@ -536,11 +536,11 @@ calls:
     location: "Cannes, France"
     kind: [projection-mapping]
     deadline: 2027-01-08
-    fee_or_budget: null
+    fee_or_budget: "Not stated"
     url: https://competitionimmersive.festival-cannes.com/2026/11/ouverture-des-appels-a-participation-pour-la-competition-immersive-et-le-marche-immersif-2027/
     found: 2026-12-28
-    status: ignored
-    notes: "Deadline seen only in trade press (sonovision.com); official page could not be fetched. XR and video-mapping projects; verify before applying."
+    status: open
+    notes: "Verified on the official page 2026-12-28. Innovative XR experiences and video-mapping projects; prize for best immersive work; shown in a 450 m2 space at the Hotel Carlton. Apply via immersivecompetition2027.paperform.co. Premiere rules and fees not on the page."
 
   - id: mutek-montreal-2027
     title: "MUTEK Montreal 2027 call for projects"
