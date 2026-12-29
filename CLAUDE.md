@@ -16,6 +16,7 @@ docs/                     the published book (MkDocs source)
   ideas/index.md          overview of the two parts
   ideas/looks.md          Part I: Looks and Styles, table of contents (auto-maintained)
   ideas/visuals.md        Part II: Generative Visuals, table of contents (auto-maintained)
+  stages/index.md         Live Stage Designs: real stages as a visual reference (maintained by hand)
   open-calls.md           current open calls (written by open-call-scout)
 sketches/<slug>/          runnable code per idea (legacy; the design-sketcher writes no code)
 pipeline/
@@ -41,6 +42,28 @@ pages group them. A default run adds 2 looks and 2 visuals.
 3. **design-sketcher**: designs the effect (layers, techniques, shaders, colors, blending) in `pipeline/work/<slug>/design.md`, no code, sets status `designed`
 4. **book-editor**: compiles the chapter `docs/ideas/<slug>.md`, updates the index, sets status `published`
 5. **open-call-scout** (separate run): maintains `pipeline/open-calls.yml` and `docs/open-calls.md`
+
+## Live Stage Designs
+
+`docs/stages/index.md` is a visual reference of real stages from festivals, techno events and
+live A/V shows. It is not part of the /grow-book pipeline: entries have no backlog.yml record,
+no `part` and no work folder, and the weekly run does not touch the page. Add entries by hand
+or on request.
+
+- One `###` entry per show or stage, under a `##` heading for its look (LED walls and giant
+  figures, holographic and layered screens, projection-mapped structures, and so on).
+- Focus on stages with a video surface: LED, projection or screens behind or around the act.
+  If there is none, keep the entry only when the light design itself is the point, and say so.
+- Entry format, in this order:
+    1. `### <Show or stage>, <artist or event>`
+    2. Facts line: `**<Artist or event>** · <year> · Design: <name>`. Leave out what is not verified.
+    3. The image with its caption, under the image rules below. Every image here is a stage photo
+       by someone, so it is either free-licensed or a quotation image. Look at it before using it.
+       No official image: no image, only `Photos: [<site>](<URL>)`.
+    4. 2-3 sentences: what is on the screens, and how light and video work together.
+    5. `**Rebuild it**`: 2-4 concrete Resolume steps, linking to chapters where they fit.
+    6. `Sources:` Markdown links.
+- No product photos, line-up posters or pictures that do not show a stage.
 
 ## Rules for all agents
 
